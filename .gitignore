@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.jepa-venv/
+.venv/
+.env
+.DS_Store
+weights_epoch_1.pt
